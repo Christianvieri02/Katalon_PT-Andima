@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Pengecekan pelaporan yang sudah ter validasi</description>
+   <name>Laporan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7beee14d-8f75-416a-8e23-1437777d28ea</testCaseGuid>
+</TestCaseEntity>

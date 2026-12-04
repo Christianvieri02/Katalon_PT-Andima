@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_PeriodePilih periodeNovember 2026Septembe</name>
+   <tag></tag>
+   <elementGuidId>91940b6f-e40d-4dca-b2fb-c850e77da83e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'period']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;period&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>ec3604d7-7c8e-4629-a0dc-a1d6415893ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>_r_2_</value>
+      <webElementGuid>e0e5104e-c41b-4af5-950f-69d7acde1f53</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>period</value>
+      <webElementGuid>fa441ec7-183c-4bae-a62e-fa9f22e32bd2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:outline-2 focus:outline-sky-600 disabled:bg-slate-100 mt-1.5 h-[42px]</value>
+      <webElementGuid>b4d25681-99b4-4205-8a6d-87bafc5fee13</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Pilih periodeNovember 2026September 2026Agustus 2026Juli 2026Juni 2026Mei 2026</value>
+      <webElementGuid>60f29db4-41c9-472c-a054-7a3d40c50594</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-de71274d60fe54d53d9ce09846409dfe</value>
+      <webElementGuid>d5da1d65-361f-4ce3-abf5-d8a6c6742e15</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'period']</value>
+      <webElementGuid>e4f782e5-cabd-4e57-920e-6e2ac02eebf5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'period']</value>
+      <webElementGuid>338d3697-2766-4e72-b7de-4d09cf9f29bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = '_r_2_' and @name = 'period' and (text() = 'Pilih periodeNovember 2026September 2026Agustus 2026Juli 2026Juni 2026Mei 2026' or . = 'Pilih periodeNovember 2026September 2026Agustus 2026Juli 2026Juni 2026Mei 2026')]</value>
+      <webElementGuid>76c6b3b2-efaa-422b-b525-b4db1ab8fbf0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

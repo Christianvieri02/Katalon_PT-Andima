@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Laporan</name>
+   <tag></tag>
+   <elementGuidId>9c383929-9efe-422c-a0fb-d9b5f35fa4eb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '/export-report']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\/export-report&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>b9a6b711-db32-4958-8a13-cd96730faf9b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex w-full items-center gap-2 rounded-md px-3 py-2 text-xs transition-colors text-[#d9e2fc]/80 hover:bg-[#1e3765] hover:text-white</value>
+      <webElementGuid>00ddc2a8-9c0d-4730-ac31-d6ae3ad300c6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/export-report</value>
+      <webElementGuid>f6f81b24-2947-4bba-b0f1-7a61219e539f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Laporan</value>
+      <webElementGuid>6710ce33-326b-4a8d-bdfd-2e9d8b211b30</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f2f43cac982368804e657883cf2c98a0</value>
+      <webElementGuid>48c2cdf3-d5fe-44a2-8b5b-a876f5f14763</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '/export-report']</value>
+      <webElementGuid>0bf253e5-b9cf-4d37-964f-89aff39d9a18</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '/export-report']</value>
+      <webElementGuid>4fa05f24-99b7-4636-8742-3de0487f8bcc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/export-report' and (text() = 'Laporan' or . = 'Laporan')]</value>
+      <webElementGuid>9a4cbc90-b1e1-4773-a698-d02184bae859</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

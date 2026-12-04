@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Tes biaya langganan</description>
+   <name>BiayaPelanggan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8f4268ec-0f75-48b8-ac38-530a0a6764fb</testCaseGuid>
+</TestCaseEntity>

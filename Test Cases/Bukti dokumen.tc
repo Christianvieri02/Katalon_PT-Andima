@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Melihat bukti dokumen yang sudah di upload namun belum di validasi</description>
+   <name>Bukti dokumen</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4de2b7e1-8b24-4d73-8147-558153dcc1dc</testCaseGuid>
+</TestCaseEntity>
